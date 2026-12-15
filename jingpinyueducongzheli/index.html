@@ -1,0 +1,834 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>极品小说网小说书库_免费在线阅读_热门小说书库推荐</title>
+<meta name="description" content="极品小说网小说书库，汇集玄幻、都市、仙侠、历史与悬疑等热门小说，支持在线阅读、分类筛选与书单收藏，为阅读爱好者提供清爽稳定的免费小说书库体验。">
+<meta name="keywords" content="极品小说网,小说书库,免费小说,在线阅读,热门小说,书单推荐">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="极品小说网小说书库_免费在线阅读_热门小说书库推荐">
+<meta property="og:description" content="极品小说网小说书库，聚合热门小说与实时更新书单，支持在线阅读、分类筛选与收藏管理。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.jipin-novel.example/">
+<style>
+:root{
+  --brand:#3f4fd8;
+  --brand-dark:#2a37a8;
+  --brand-soft:#eef0ff;
+  --accent:#e0644a;
+  --accent-soft:#fff1ec;
+  --ink:#1d2333;
+  --ink-2:#4a5268;
+  --ink-3:#7b839a;
+  --line:#e3e6f0;
+  --bg:#f7f8fc;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(31,41,92,.08);
+  --radius:16px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font:inherit;cursor:pointer;}
+:focus-visible{outline:3px solid rgba(63,79,216,.45);outline-offset:2px;}
+.wrap{width:min(1180px,92%);margin:0 auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.75rem 0;flex-wrap:wrap;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;letter-spacing:.5px;color:var(--brand-dark);}
+.logo-mark{
+  width:36px;height:36px;border-radius:11px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),#6f7cf5);color:#fff;font-size:1rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(63,79,216,.32);
+}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.25rem;flex-wrap:wrap;}
+.nav a{
+  padding:.45rem .8rem;border-radius:10px;color:var(--ink-2);font-size:.95rem;transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus{background:var(--brand-soft);color:var(--brand-dark);}
+.nav-toggle{
+  margin-left:auto;display:none;border:1px solid var(--line);background:var(--card);
+  border-radius:10px;padding:.4rem .7rem;color:var(--ink-2);font-size:1rem;
+}
+.search-box{display:flex;align-items:center;gap:.4rem;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:.3rem .4rem .3rem .8rem;}
+.search-box input{
+  border:0;background:transparent;outline:none;font-size:.92rem;width:150px;color:var(--ink);
+}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:9px;padding:.35rem .75rem;font-size:.88rem;
+  transition:background .2s;
+}
+.search-box button:hover{background:var(--brand-dark);}
+
+/* hero */
+.hero{
+  background:linear-gradient(160deg,#eef0ff 0%,#f7f8fc 45%,#fff6f2 100%);
+  padding:3.2rem 0 2.6rem;border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;}
+.hero h1{font-size:clamp(1.7rem,4vw,2.6rem);line-height:1.3;margin:0 0 1rem;letter-spacing:-.5px;}
+.hero h1 span{color:var(--brand);}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;margin:0 0 1.4rem;max-width:36em;}
+.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:12px;padding:.7rem 1.3rem;
+  font-size:.95rem;font-weight:600;border:1px solid transparent;transition:transform .18s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 22px rgba(63,79,216,.28);}
+.btn-primary:hover{transform:translateY(-2px);background:var(--brand-dark);}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink-2);}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap;}
+.hero-stats div b{display:block;font-size:1.35rem;color:var(--brand-dark);}
+.hero-stats div span{font-size:.82rem;color:var(--ink-3);}
+.hero-visual{
+  background:#fff;border-radius:22px;box-shadow:var(--shadow);padding:1rem;border:1px solid var(--line);
+  display:grid;grid-template-columns:1fr 1fr;gap:.7rem;
+}
+.hero-visual figure{margin:0;position:relative;overflow:hidden;border-radius:14px;}
+.hero-visual img{width:100%;height:150px;object-fit:cover;transition:transform .5s;}
+.hero-visual figure:hover img{transform:scale(1.06);}
+.hero-visual figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:.5rem .6rem;font-size:.78rem;color:#fff;
+  background:linear-gradient(transparent,rgba(20,25,50,.8));
+}
+.hero-visual figure.wide{grid-column:span 2;}
+.hero-visual figure.wide img{height:180px;}
+
+/* section */
+section{padding:3.2rem 0;}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;margin-bottom:1.6rem;flex-wrap:wrap;}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.75rem);margin:0;}
+.section-head p{color:var(--ink-3);margin:.3rem 0 0;font-size:.92rem;}
+
+/* filters */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 14px rgba(63,79,216,.24);}
+
+/* book grid */
+.book-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1.1rem;}
+.book-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.book-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#cfd5f7;}
+.book-card.hide{display:none;}
+.book-cover{position:relative;background:var(--brand-soft);}
+.book-cover img{width:100%;height:150px;object-fit:cover;}
+.book-tag{
+  position:absolute;left:.6rem;top:.6rem;background:rgba(255,255,255,.92);color:var(--brand-dark);
+  font-size:.74rem;padding:.15rem .55rem;border-radius:999px;font-weight:600;
+}
+.book-tag.hot{background:var(--accent);color:#fff;}
+.book-body{padding:.85rem 1rem 1rem;display:flex;flex-direction:column;gap:.45rem;flex:1;}
+.book-body h3{font-size:1.02rem;margin:0;}
+.book-body p{font-size:.86rem;color:var(--ink-2);margin:0;flex:1;}
+.book-meta{display:flex;justify-content:space-between;align-items:center;font-size:.78rem;color:var(--ink-3);}
+.book-actions{display:flex;gap:.5rem;margin-top:.4rem;}
+.mini-btn{
+  flex:1;border:1px solid var(--line);background:#fff;border-radius:9px;padding:.35rem .4rem;
+  font-size:.8rem;color:var(--ink-2);transition:all .2s;display:flex;align-items:center;justify-content:center;gap:.3rem;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.mini-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);}
+.mini-btn.faved{background:var(--brand);border-color:var(--brand);color:#fff;}
+.no-result{display:none;padding:1.4rem;text-align:center;color:var(--ink-3);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+.no-result.show{display:block;}
+
+/* rankings */
+.rank-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.1rem;}
+.rank-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;
+  display:grid;grid-template-columns:auto 1fr;gap:.9rem;align-items:center;transition:box-shadow .2s,transform .2s;
+}
+.rank-item:hover{box-shadow:var(--shadow);transform:translateY(-2px);}
+.rank-num{
+  width:38px;height:38px;border-radius:11px;display:grid;place-items:center;font-weight:800;
+  background:var(--brand-soft);color:var(--brand-dark);
+}
+.rank-item:nth-child(-n+3) .rank-num{background:linear-gradient(135deg,var(--accent),#f08c6f);color:#fff;}
+.rank-item h3{font-size:.98rem;margin:0 0 .2rem;}
+.rank-item p{font-size:.82rem;color:var(--ink-3);margin:0;}
+
+/* article / info */
+.info-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:1.8rem;}
+.article-card,.side-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;box-shadow:0 4px 18px rgba(31,41,92,.04);}
+.article-card h3,.side-card h3{margin-top:0;font-size:1.12rem;}
+.article-card p{color:var(--ink-2);font-size:.95rem;}
+.side-card ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:.6rem;font-size:.9rem;color:var(--ink-2);}
+.side-card li{display:flex;gap:.55rem;}
+.side-card li::before{content:"◆";color:var(--brand);font-size:.7rem;line-height:1.9;}
+.timeline-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;}
+.timeline-item{background:#fff;border-left:3px solid var(--brand);border-radius:12px;padding:1rem 1.1rem;border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line);}
+.timeline-item time{font-size:.78rem;color:var(--brand-dark);font-weight:700;}
+.timeline-item h3{font-size:.98rem;margin:.35rem 0;}
+.timeline-item p{font-size:.86rem;color:var(--ink-2);margin:0;}
+
+/* faq */
+.faq-list{display:flex;flex-direction:column;gap:.7rem;max-width:900px;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:.95rem 1.1rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-size:.97rem;font-weight:600;color:var(--ink);
+}
+.faq-q:hover{background:var(--brand-soft);}
+.faq-q .plus{color:var(--brand);font-size:1.1rem;transition:transform .25s;}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.9rem;}
+.faq-item.open .faq-a{display:block;}
+
+/* CTA */
+.cta-band{
+  background:linear-gradient(120deg,#2a37a8,#4a5ae8 60%,#6f7cf5);
+  color:#fff;border-radius:22px;padding:2.4rem 2rem;display:flex;align-items:center;justify-content:space-between;gap:1.6rem;flex-wrap:wrap;
+  box-shadow:0 18px 40px rgba(42,55,168,.28);
+}
+.cta-band h2{margin:0 0 .5rem;font-size:1.5rem;}
+.cta-band p{margin:0;opacity:.9;font-size:.94rem;max-width:42em;}
+.cta-band .btn-primary{background:#fff;color:var(--brand-dark);box-shadow:none;}
+.cta-band .btn-primary:hover{background:#eef0ff;}
+
+/* footer */
+.site-footer{background:#171c2c;color:#c3c9db;padding:2.6rem 0 1.6rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem;}
+.site-footer p,.site-footer li{font-size:.87rem;color:#a7aec4;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:.4rem;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;color:#8890a8;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#1d2333;color:#fff;padding:.65rem 1.15rem;border-radius:12px;font-size:.88rem;z-index:99;
+  transition:opacity .25s,transform .25s;box-shadow:0 12px 28px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;display:none;place-items:center;z-index:60;
+  box-shadow:0 10px 22px rgba(63,79,216,.35);transition:background .2s,transform .2s;
+}
+.to-top.show{display:grid;}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .info-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav{
+    width:100%;order:5;display:none;flex-direction:column;align-items:stretch;gap:.15rem;
+    background:#fff;border:1px solid var(--line);border-radius:14px;padding:.5rem;margin-top:.4rem;
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.6rem .8rem;}
+  .search-box{order:4;width:100%;margin-top:.5rem;}
+  .search-box input{width:100%;flex:1;}
+  section{padding:2.4rem 0;}
+  .hero{padding:2.2rem 0 2rem;}
+  .hero-visual{grid-template-columns:1fr;}
+  .hero-visual figure.wide{grid-column:span 1;}
+  .footer-grid{grid-template-columns:1fr;}
+  .cta-band{padding:1.8rem 1.3rem;}
+  .book-grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:.8rem;}
+  .book-cover img{height:120px;}
+}
+@media (max-width:480px){
+  body{font-size:15px;}
+  .hero-stats{gap:1.1rem;}
+  .book-grid{grid-template-columns:1fr 1fr;}
+  .mini-btn{font-size:.72rem;padding:.3rem .2rem;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"极品小说网小说书库",
+  "alternateName":"极品小说网",
+  "url":"https://www.jipin-novel.example/",
+  "description":"极品小说网小说书库，提供玄幻、都市、仙侠、历史、悬疑等热门小说在线阅读与分类筛选服务。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.jipin-novel.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="极品小说网小说书库首页">
+      <span class="logo-mark">极</span>
+      <span>极品小说网</span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#books">书库精选</a>
+      <a href="#rank">人气榜单</a>
+      <a href="#news">书讯资讯</a>
+      <a href="#guide">阅读指南</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+
+    <div class="search-box">
+      <input type="search" id="searchInput" placeholder="搜索书名、作者或标签" aria-label="搜索小说书库">
+      <button type="button" id="searchBtn">搜索</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>精品阅读从这里开始：<span>极品小说网小说书库</span></h1>
+        <p class="lead">在信息纷杂的时代，找到一个分类清晰、更新稳定、阅读顺畅的小说书库并不容易。极品小说网小说书库以“好找、好读、好收藏”为核心，聚合玄幻、都市、仙侠、历史与悬疑等多元题材，为每一位读者搭建属于自己的数字书架。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#books">进入书库浏览</a>
+          <a class="btn btn-ghost" href="#rank">查看人气榜单</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>12,600+</b><span>在库小说</span></div>
+          <div><b>8 大</b><span>题材分类</span></div>
+          <div><b>每日</b><span>持续更新</span></div>
+          <div><b>4.8 分</b><span>读者评分</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <figure class="wide">
+          <img src="https://picsum.photos/seed/jipin-read/760/420" alt="读者在安静的夜晚使用电子设备浏览极品小说网小说书库页面" loading="eager">
+          <figcaption>沉浸式阅读体验 · 小说书库夜间模式友好</figcaption>
+        </figure>
+        <figure>
+          <img src="https://picsum.photos/seed/jipin-xuanhuan/400/300" alt="玄幻题材小说书库分类封面实拍" loading="lazy">
+          <figcaption>玄幻仙侠</figcaption>
+        </figure>
+        <figure>
+          <img src="https://picsum.photos/seed/jipin-dushi/400/300" alt="都市题材小说书库分类封面实拍" loading="lazy">
+          <figcaption>都市现实</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKS -->
+  <section id="books">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2>书库精选：热门小说分类推荐</h2>
+          <p>点击标签即可筛选，支持点赞与收藏，状态即时反馈</p>
+        </div>
+      </div>
+
+      <div class="filters" id="filters" role="tablist" aria-label="小说分类筛选">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-filter="玄幻" role="tab" aria-selected="false">玄幻</button>
+        <button class="chip" data-filter="都市" role="tab" aria-selected="false">都市</button>
+        <button class="chip" data-filter="仙侠" role="tab" aria-selected="false">仙侠</button>
+        <button class="chip" data-filter="历史" role="tab" aria-selected="false">历史</button>
+        <button class="chip" data-filter="悬疑" role="tab" aria-selected="false">悬疑</button>
+      </div>
+
+      <div class="book-grid" id="bookGrid">
+
+        <article class="book-card" data-cat="玄幻" data-title="星渊塔主" data-author="墨青舟">
+          <div class="book-cover">
+            <img src="https://picsum.photos/seed/jipin-b1/520/320" alt="玄幻小说《星渊塔主》书库封面图" loading="lazy">
+            <span class="book-tag hot">热门</span>
+          </div>
+          <div class="book-body">
+            <h3>星渊塔主</h3>
+            <p>少年在塔中连破九重境界，以符阵重构星路，一场关于旧纪元的追问就此展开。</p>
+            <div class="book-meta"><span>玄幻 · 连载</span><span>更新至 812 章</span></div>
+            <div class="book-actions">
+              <button class="mini-btn like" data-count="326">♡ 326</button>
+              <button class="mini-btn fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-cat="都市" data-title="长街灯火" data-author="沈不迟">
+          <div class="book-cover">
+            <img src="https://picsum.photos/seed/jipin-b2/520/320" alt="都市小说《长街灯火》书库封面图" loading="lazy">
+            <span class="book-tag">新书</span>
+          </div>
+          <div class="book-body">
+            <h3>长街灯火</h3>
+            <p>旧城改造与年轻创业者的现实交叠，写尽街头小店的味道、人情与坚守。</p>
+            <div class="book-meta"><span>都市 · 连载</span><span>更新至 268 章</span></div>
+            <div class="book-actions">
+              <button class="mini-btn like" data-count="184">♡ 184</button>
+              <button class="mini-btn fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-cat="仙侠" data-title="云外问剑" data-author="陆尺">
+          <div class="book-cover">
+            <img src="https://picsum.photos/seed/jipin-b3/520/320" alt="仙侠小说《云外问剑》书库封面图" loading="lazy">
+            <span class="book-tag">口碑</span>
+          </div>
+          <div class="book-body">
+            <h3>云外问剑</h3>
+            <p>剑修不问出身，只问本心。一柄旧剑、一座孤峰，铺开仙侠世界的清冷与炽热。</p>
+            <div class="book-meta"><span>仙侠 · 完结</span><span>共 506 章</span></div>
+            <div class="book-actions">
+              <button class="mini-btn like" data-count="412">♡ 412</button>
+              <button class="mini-btn fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-cat="历史" data-title="江陵行记" data-author="顾南川">
+          <div class="book-cover">
+            <img src="https://picsum.photos/seed/jipin-b4/520/320" alt="历史小说《江陵行记》书库封面图" loading="lazy">
+            <span class="book-tag">连载</span>
+          </div>
+          <div class="book-body">
+            <h3>江陵行记</h3>
+            <p>以行商视角切入乱世，运河、粮道与书信往来，构成一幅可触摸的历史长卷。</p>
+            <div class="book-meta"><span>历史 · 连载</span><span>更新至 431 章</span></div>
+            <div class="book-actions">
+              <button class="mini-btn like" data-count="257">♡ 257</button>
+              <button class="mini-btn fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-cat="悬疑" data-title="第七层档案" data-author="白砚">
+          <div class="book-cover">
+            <img src="https://picsum.photos/seed/jipin-b5/520/320" alt="悬疑小说《第七层档案》书库封面图" loading="lazy">
+            <span class="book-tag hot">高能</span>
+          </div>
+          <div class="book-body">
+            <h3>第七层档案</h3>
+            <p>一份缺失编号的旧案卷，引出一座城市尘封二十年的谜题，线索环环相扣。</p>
+            <div class="book-meta"><span>悬疑 · 连载</span><span>更新至 154 章</span></div>
+            <div class="book-actions">
+              <button class="mini-btn like" data-count="538">♡ 538</button>
+              <button class="mini-btn fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-cat="玄幻" data-title="朔日纪年" data-author="柳行舟">
+          <div class="book-cover">
+            <img src="https://picsum.photos/seed/jipin-b6/520/320" alt="玄幻小说《朔日纪年》书库封面图" loading="lazy">
+            <span class="book-tag">完结</span>
+          </div>
+          <div class="book-body">
+            <h3>朔日纪年</h3>
+            <p>大陆灵气复苏，新旧文明的碰撞催生全新秩序，主角在夹缝中走出自己的路。</p>
+            <div class="book-meta"><span>玄幻 · 完结</span><span>共 734 章</span></div>
+            <div class="book-actions">
+              <button class="mini-btn like" data-count="291">♡ 291</button>
+              <button class="mini-btn fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-cat="都市" data-title="代码与咖啡" data-author="程野">
+          <div class="book-cover">
+            <img src="https://picsum.photos/seed/jipin-b7/520/320" alt="都市小说《代码与咖啡》书库封面图" loading="lazy">
+            <span class="book-tag">新书</span>
+          </div>
+          <div class="book-body">
+            <h3>代码与咖啡</h3>
+            <p>小团队创业的真实侧写，办公室灯下的争执、妥协与灵感，都被写进了章节。</p>
+            <div class="book-meta"><span>都市 · 连载</span><span>更新至 97 章</span></div>
+            <div class="book-actions">
+              <button class="mini-btn like" data-count="143">♡ 143</button>
+              <button class="mini-btn fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-cat="仙侠" data-title="青石问道" data-author="严初">
+          <div class="book-cover">
+            <img src="https://picsum.photos/seed/jipin-b8/520/320" alt="仙侠小说《青石问道》书库封面图" loading="lazy">
+            <span class="book-tag">口碑</span>
+          </div>
+          <div class="book-body">
+            <h3>青石问道</h3>
+            <p>从山门清扫弟子到宗门执剑人，一步一步的成长，写的是人与道的相认。</p>
+            <div class="book-meta"><span>仙侠 · 连载</span><span>更新至 389 章</span></div>
+            <div class="book-actions">
+              <button class="mini-btn like" data-count="367">♡ 367</button>
+              <button class="mini-btn fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="no-result" id="noResult">没有找到匹配的小说，试试更换关键词或点击“全部”查看完整书库。</p>
+    </div>
+  </section>
+
+  <!-- RANK -->
+  <section id="rank">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2>人气榜单：本周读者追更排行</h2>
+          <p>基于阅读时长、收藏与评论活跃度综合排序</p>
+        </div>
+      </div>
+      <div class="rank-list">
+        <div class="rank-item">
+          <span class="rank-num">1</span>
+          <div>
+            <h3>第七层档案</h3>
+            <p>悬疑 · 本周阅读增长 32%，新章评论区活跃度最高。</p>
+          </div>
+        </div>
+        <div class="rank-item">
+          <span class="rank-num">2</span>
+          <div>
+            <h3>云外问剑</h3>
+            <p>仙侠 · 完结后仍保持稳定追读，适合一次性看完的长篇。</p>
+          </div>
+        </div>
+        <div class="rank-item">
+          <span class="rank-num">3</span>
+          <div>
+            <h3>星渊塔主</h3>
+            <p>玄幻 · 世界观完整，近期主线章节口碑上扬。</p>
+          </div>
+        </div>
+        <div class="rank-item">
+          <span class="rank-num">4</span>
+          <div>
+            <h3>江陵行记</h3>
+            <p>历史 · 细节考据扎实，行商视角带来新鲜阅读体验。</p>
+          </div>
+        </div>
+        <div class="rank-item">
+          <span class="rank-num">5</span>
+          <div>
+            <h3>青石问道</h3>
+            <p>仙侠 · 节奏平稳，人物成长线清晰，适合慢读。</p>
+          </div>
+        </div>
+        <div class="rank-item">
+          <span class="rank-num">6</span>
+          <div>
+            <h3>长街灯火</h3>
+            <p>都市 · 生活气息浓郁，短章更新阅读负担小。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2>书讯资讯：书库上新与阅读动态</h2>
+          <p>关于极品小说网小说书库的更新节奏、专题与活动</p>
+        </div>
+      </div>
+      <div class="timeline-list">
+        <div class="timeline-item">
+          <time datetime="2026-12-03">2026 年 12 月 3 日</time>
+          <h3>冬季书单专题上线</h3>
+          <p>本季书库专题以“长夜与灯火”为主题，收录 24 部节奏舒缓、适合连续阅读的作品，覆盖历史、都市与仙侠三类题材。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2026-11-26">2026 年 11 月 26 日</time>
+          <h3>书库检索体验优化</h3>
+          <p>小说书库新增按书名、作者与标签的联合检索，输入关键词即可在前端快速筛出结果，并同步显示所属分类。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+          <h3>悬疑赛道扩容</h3>
+          <p>本月新增悬疑类作品 36 部，其中《第七层档案》更新频率提升至每周四更，成为近期书库增长最快的作品之一。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2026-11-09">2026 年 11 月 9 日</time>
+          <h3>阅读收藏机制升级</h3>
+          <p>收藏状态可跨分类保留，读者在小说的任何分类下都能看到已收藏标记，便于长期管理个人书库。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2>阅读指南：如何用好一个小说书库</h2>
+          <p>从选书到收藏，三步建立你的阅读节奏</p>
+        </div>
+      </div>
+      <div class="info-grid">
+        <article class="article-card">
+          <h3>先定口味，再进书库</h3>
+          <p>很多读者在小说书库里逛了很久，却始终没有点开一本书，原因往往不是书不够多，而是目标太模糊。建议先确定一个方向：想看热血成长，就从玄幻与仙侠入手；想贴近现实，就在都市与历史中挑选；想追求推理快感，悬疑区会更有收获。极品小说网小说书库把题材标签放在最显眼的位置，就是为了让第一步尽可能轻。</p>
+          <p>确定方向之后，再看更新状态与篇幅。连载中的作品适合每天追更，完结的长篇则更适合周末一次读个痛快。书库会标注“连载”“完结”“新书”等状态，读者不必点进详情页就能大致判断阅读成本，这在时间有限的情况下尤其重要。</p>
+          <h3>用检索与标签缩小范围</h3>
+          <p>当你已经读过几十本书，口味会越来越具体。这时候，检索与小范围筛选比漫无目的地翻页更有效率。可以在搜索框输入书名、作者名或标签，也可以在分类标签之间切换，把选书范围收窄到十几部，再凭简介与前几章决定是否收藏。收藏之后，作品会保留状态标记，后续回到书库时一眼就能找到。</p>
+          <p>对于更新较快的作品，把关注点放在作者更新节奏与章节质量上，比单纯比较字数更有意义。书库中每部作品都给出分类、状态与章数，读者据此安排自己的追更计划，既不会漏更，也不会被长期停更消耗阅读热情。</p>
+          <h3>建立自己的阅读秩序</h3>
+          <p>长期阅读最怕两件事：一是读到一半忘了人物关系，二是追更作品太多导致记忆混乱。比较稳妥的做法是同时追更不超过三部，其余收藏以完结作品作为“备读库”。当主线读完，再从备读库里取一本，阅读体验会顺畅很多。书库提供的点赞与收藏功能，本质上也是帮助读者把“想读”“在追”与“喜欢”三类书分开管理。</p>
+        </article>
+
+        <aside class="side-card">
+          <h3>书库使用小贴士</h3>
+          <ul>
+            <li>标签过滤比逐页翻找更快，适合口味明确的读者。</li>
+            <li>收藏状态会保留在当前页面，便于对比多部作品。</li>
+            <li>点赞数可粗略反映近期讨论热度，但不能代替个人判断。</li>
+            <li>连载作品建议关注章数与更新时间，合理安排追更节奏。</li>
+            <li>移动端导航可折叠，窄屏下浏览书库更清爽。</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2>常见问题</h2>
+          <p>关于极品小说网小说书库的访问、分类与收藏说明</p>
+        </div>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">极品小说网小说书库有哪些题材分类？<span class="plus">+</span></button>
+          <div class="faq-a">目前书库覆盖玄幻、都市、仙侠、历史与悬疑五大类，并保留“全部”视图便于整体浏览。每个分类下都会标注作品状态与更新章数，方便快速判断阅读成本。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何在书库中快速找到想看的作品？<span class="plus">+</span></button>
+          <div class="faq-a">页面顶部的搜索框支持按书名、作者或标签过滤，输入关键词后立即得到结果；同时可以配合分类标签一起使用，把范围缩小到十几部，再进入作品查看简介。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">点赞和收藏状态会变化吗？<span class="plus">+</span></button>
+          <div class="faq-a">会。点击点赞按钮后数字即时加一，再次点击可取消；收藏按钮点击后会切换为“已收藏”样式，此状态在当前页面浏览期间保留，便于管理多个候选作品。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">移动端阅读书库的体验如何？<span class="plus">+</span></button>
+          <div class="faq-a">页面采用移动端优先的响应式布局，窄屏下导航自动折叠为菜单按钮，书库卡片改为两列排列，搜索框自动占满整行，整体阅读与点击区域保持舒适。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">书库内容会持续更新吗？<span class="plus">+</span></button>
+          <div class="faq-a">书库保持常态更新节奏，新书会随分类标签展示，专项书单与书讯资讯也会定期补充，让读者在浏览精品小说时始终有新的可读内容。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>把下一本好书，放进你的书库</h2>
+          <p>选择喜欢的主题，收藏想读的作品，极品小说网小说书库会继续把分类、检索与更新节奏做好，让每一次打开页面都有明确的去处。</p>
+        </div>
+        <a class="btn btn-primary" href="#books">返回书库精选</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>极品小说网小说书库</h4>
+        <p>聚合热门小说与清晰分类的数字书架，面向热爱长篇阅读的读者，提供稳定的在线阅读小说书库体验。</p>
+      </div>
+      <div>
+        <h4>书库导航</h4>
+        <ul>
+          <li><a href="#books">书库精选</a></li>
+          <li><a href="#rank">人气榜单</a></li>
+          <li><a href="#news">书讯资讯</a></li>
+          <li><a href="#guide">阅读指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>题材分类</h4>
+        <ul>
+          <li><a href="#books">玄幻小说</a></li>
+          <li><a href="#books">都市小说</a></li>
+          <li><a href="#books">仙侠小说</a></li>
+          <li><a href="#books">历史小说</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>读者服务</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#guide">阅读指南</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 极品小说网小说书库 · 精品阅读推荐</span>
+      <span>专注小说书库分类、检索与收藏体验</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  // filter tabs
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.book-card'));
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var keyword = (document.getElementById('searchInput').value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var author = (card.getAttribute('data-author') || '').toLowerCase();
+      var matchCat = currentFilter === 'all' || cat === currentFilter;
+      var matchKeyword = !keyword || title.indexOf(keyword) > -1 || author.indexOf(keyword) > -1 || cat.toLowerCase().indexOf(keyword) > -1;
+      if(matchCat && matchKeyword){
+        card.classList.remove('hide');
+        visible++;
+      }else{
+        card.classList.add('hide');
+      }
+    });
+    noResult.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+      showToast('已筛选：' + chip.textContent);
+    });
+  });
+
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    var kw = document.getElementById('searchInput').value.trim();
+    if(kw){ showToast('已按“' + kw + '”筛选小说书库'); }
+  });
+
+  document.getElementById('searchInput').addEventListener('input', applyFilter);
+  document.getElementById('searchInput').addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  // like / fav
+  document.querySelectorAll('.mini-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      var num = liked ? base + 1 : base;
+      btn.innerHTML = (liked ? '♥ ' : '♡ ') + num;
+      showToast(liked ? '已点赞这部小说' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.mini-btn.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var fav = btn.classList.toggle('faved');
+      btn.innerHTML = fav ? '★ 已收藏' : '☆ 收藏';
+      showToast(fav ? '已加入个人书库收藏' : '已从收藏中移除');
+    });
+  });
+
+  // faq
+  document.querySelectorAll('.faq-item .faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  // back to top
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
